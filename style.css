@@ -1,0 +1,90 @@
+/* Body Styling */
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(45deg,#ff4d6d,#ff758c);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Poppins', Arial, sans-serif;
+  overflow: hidden;
+  text-align: center;
+  color: white;
+}
+
+/* Hidden elements */
+.hidden {
+  display: none;
+  opacity: 0;
+}
+
+/* Button Styling */
+button {
+  padding: 15px 30px;
+  font-size: 20px;
+  border: none;
+  border-radius: 25px;
+  background: red;
+  color: white;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: darkred;
+}
+
+/* Heart Rain */
+.heart {
+  position: absolute;
+  top: -10%;
+  font-size: 40px;
+  animation: fall 4s linear infinite;
+  color: red;
+}
+
+@keyframes fall {
+  0% { top: -10%; opacity: 1; }
+  100% { top: 110%; opacity: 0; }
+}
+
+/* Big Heart */
+#bigHeart {
+  position: absolute;
+  font-size: 200px;
+  animation: blast 1s ease forwards;
+}
+
+@keyframes blast {
+  0% { transform: scale(0); opacity: 0; }
+  100% { transform: scale(3); color: red; opacity: 1; }
+}
+
+/* Fade-in animation for text */
+.fadeIn {
+  animation: fadeIn 1.2s forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive Text for Phone */
+#text, #finalText {
+  font-size: 5vw; /* automatically adjusts for phone and desktop */
+  font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  #text, #finalText {
+    font-size: 7vw; /* slightly bigger on small screens */
+  }
+
+  button {
+    font-size: 18px;
+    padding: 12px 25px;
+  }
+}
